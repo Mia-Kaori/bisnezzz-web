@@ -1,0 +1,143 @@
+body {
+  background-color: #f5f5f5;
+  color: #474329;
+  font-family: "Inter", "Helvetica Neue", Arial, sans-serif;
+}
+
+a {
+  color: #a8285f;
+}
+a:focus-visible {
+  outline: 3px solid #474329;
+  outline-offset: 3px;
+}
+
+h1 {
+  font-family: "Anton", "Impact", "Arial Narrow", sans-serif;
+  font-size: 2.25rem;
+  text-transform: uppercase;
+}
+
+.cabecera {
+  background-color: #ffffff;
+  border-bottom: 2px solid #474329;
+}
+.cabecera .container {
+  flex-wrap: wrap;
+}
+
+.logo {
+  width: auto;
+  height: 2.5rem;
+}
+
+.menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 1.5rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.menu a {
+  display: inline-block;
+  padding: 0.5rem 0;
+  border-bottom: 3px solid transparent;
+  color: #474329;
+  font-weight: 600;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.menu a:hover {
+  border-bottom-color: #474329;
+}
+.menu a[aria-current=page] {
+  border-bottom-color: #a8285f;
+  font-weight: 700;
+}
+
+.intro {
+  max-width: 40rem;
+}
+
+.ficha {
+  --bs-card-bg: #ffffff;
+  --bs-card-border-width: 2px;
+  --bs-card-border-color: #474329;
+  --bs-card-border-radius: 1rem;
+  height: 100%;
+  color: #474329;
+}
+.ficha .card-title {
+  font-family: "Anton", "Impact", "Arial Narrow", sans-serif;
+  font-size: 1.5rem;
+  text-transform: uppercase;
+}
+.ficha .precio-oferta {
+  color: #a8285f;
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+.ficha .disponible {
+  color: #1d6b3a;
+  font-weight: 600;
+}
+
+.acciones {
+  flex-wrap: wrap;
+}
+
+.btn-bisnezzz {
+  --bs-btn-bg: #474329;
+  --bs-btn-color: #f5f5f5;
+  --bs-btn-border-color: #474329;
+  --bs-btn-hover-bg: #a8285f;
+  --bs-btn-hover-color: #ffffff;
+  --bs-btn-hover-border-color: #a8285f;
+  --bs-btn-active-bg: #a8285f;
+  --bs-btn-active-color: #ffffff;
+  --bs-btn-active-border-color: #a8285f;
+  border-width: 2px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.btn-bisnezzz:focus-visible {
+  outline: 3px solid #474329;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.btn-bisnezzz-borde {
+  --bs-btn-bg: transparent;
+  --bs-btn-color: #474329;
+  --bs-btn-border-color: #474329;
+  --bs-btn-hover-bg: #474329;
+  --bs-btn-hover-color: #f5f5f5;
+  --bs-btn-hover-border-color: #474329;
+  --bs-btn-active-bg: #474329;
+  --bs-btn-active-color: #f5f5f5;
+  --bs-btn-active-border-color: #474329;
+  border-width: 2px;
+  border-radius: 999px;
+  font-weight: 600;
+}
+.btn-bisnezzz-borde:focus-visible {
+  outline: 3px solid #474329;
+  outline-offset: 3px;
+  box-shadow: none;
+}
+
+.pie {
+  border-top: 4px solid #fc75b4;
+  background-color: #474329;
+  color: #f5f5f5;
+}
+
+@media (min-width: 48rem) {
+  h1 {
+    font-size: 3.5rem;
+  }
+  .intro {
+    font-size: 1.125rem;
+  }
+}

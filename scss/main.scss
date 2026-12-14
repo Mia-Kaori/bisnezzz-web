@@ -1,0 +1,155 @@
+$color-fondo: #f5f5f5;
+$color-superficie: #ffffff;
+$color-texto: #474329;
+$color-enlace: #a8285f;
+$color-acento: #fc75b4;
+$color-disponible: #1d6b3a;
+
+$fuente-titulos: "Anton", "Impact", "Arial Narrow", sans-serif;
+$fuente-texto: "Inter", "Helvetica Neue", Arial, sans-serif;
+
+$espacio: 1rem;
+$grosor-borde: 2px;
+$radio: 1rem;
+
+@mixin boton($fondo, $texto, $fondo-hover, $texto-hover) {
+    --bs-btn-bg: #{$fondo};
+    --bs-btn-color: #{$texto};
+    --bs-btn-border-color: #{$color-texto};
+    --bs-btn-hover-bg: #{$fondo-hover};
+    --bs-btn-hover-color: #{$texto-hover};
+    --bs-btn-hover-border-color: #{$fondo-hover};
+    --bs-btn-active-bg: #{$fondo-hover};
+    --bs-btn-active-color: #{$texto-hover};
+    --bs-btn-active-border-color: #{$fondo-hover};
+    border-width: $grosor-borde;
+    border-radius: 999px;
+    font-weight: 600;
+
+    &:focus-visible {
+        outline: 3px solid $color-texto;
+        outline-offset: 3px;
+        box-shadow: none;
+    }
+}
+
+body {
+    background-color: $color-fondo;
+    color: $color-texto;
+    font-family: $fuente-texto;
+}
+
+a {
+    color: $color-enlace;
+
+    &:focus-visible {
+        outline: 3px solid $color-texto;
+        outline-offset: 3px;
+    }
+}
+
+h1 {
+    font-family: $fuente-titulos;
+    font-size: 2.25rem;
+    text-transform: uppercase;
+}
+
+.cabecera {
+    background-color: $color-superficie;
+    border-bottom: $grosor-borde solid $color-texto;
+
+    .container {
+        flex-wrap: wrap;
+    }
+}
+
+.logo {
+    width: auto;
+    height: 2.5rem;
+}
+
+.menu {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0 $espacio * 1.5;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    a {
+        display: inline-block;
+        padding: $espacio * 0.5 0;
+        border-bottom: 3px solid transparent;
+        color: $color-texto;
+        font-weight: 600;
+        text-decoration: none;
+        text-transform: uppercase;
+
+        &:hover {
+            border-bottom-color: $color-texto;
+        }
+
+        &[aria-current="page"] {
+            border-bottom-color: $color-enlace;
+            font-weight: 700;
+        }
+    }
+}
+
+.intro {
+    max-width: 40rem;
+}
+
+.ficha {
+    --bs-card-bg: #{$color-superficie};
+    --bs-card-border-width: #{$grosor-borde};
+    --bs-card-border-color: #{$color-texto};
+    --bs-card-border-radius: #{$radio};
+    height: 100%;
+    color: $color-texto;
+
+    .card-title {
+        font-family: $fuente-titulos;
+        font-size: 1.5rem;
+        text-transform: uppercase;
+    }
+
+    .precio-oferta {
+        color: $color-enlace;
+        font-size: 1.5rem;
+        font-weight: 700;
+    }
+
+    .disponible {
+        color: $color-disponible;
+        font-weight: 600;
+    }
+}
+
+.acciones {
+    flex-wrap: wrap;
+}
+
+.btn-bisnezzz {
+    @include boton($color-texto, $color-fondo, $color-enlace, $color-superficie);
+}
+
+.btn-bisnezzz-borde {
+    @include boton(transparent, $color-texto, $color-texto, $color-fondo);
+}
+
+.pie {
+    border-top: 4px solid $color-acento;
+    background-color: $color-texto;
+    color: $color-fondo;
+}
+
+@media (min-width: 48rem) {
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    .intro {
+        font-size: 1.125rem;
+    }
+}
