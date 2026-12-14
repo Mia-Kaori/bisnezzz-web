@@ -126,3 +126,25 @@ He utilizado **Claude** (Anthropic) como asistente durante el proyecto para:
 - Comprobar contrastes y anchuras de pantalla.
 
 Las decisiones de diseño y de contenido son mías. He revisado todo el código entregado y puedo explicarlo y modificarlo.
+
+## 10. AC2.2 - Página adaptable con Bootstrap
+**Página nueva:** «Ofertas de la semana» · archivo `catalogo-adaptable.html`.
+ 
+Catálogo de 4 prendas con 10 € de descuento (After Hours Tee, Necessary Girl Tee, Aliens Tee y Sudadera This & That), hecho *mobile-first* con la rejilla y las tarjetas de Bootstrap: 1 columna en móvil, 2 desde 768 px (2 + 2) y las 4 en fila desde 1200 px.
+ 
+**Cómo abrirla:**
+- Desde la web: enlace **Ofertas** del menú superior de cualquier página.
+
+**Archivos:**
+ 
+| Archivo | Uso |
+|---|---|
+| `catalogo-adaptable.html` | Estructura de la página. |
+| `bootstrap-5.3.9-dist/` | Bootstrap 5.3.9 descargado en local; la página usa `bootstrap-5.3.9-dist/css/bootstrap.min.css`. |
+| `scss/main.scss` | Estilos propios en Sass: variables, anidamiento y un mixin para dos variantes de botón. |
+| `css/main.css` | CSS generado desde el `.scss`; es el que enlaza el HTML, después de Bootstrap. |
+| `docs/ac22-comprobacion.md` | Boceto, decisiones y comprobaciones, con capturas en `docs/capturas/ac22-*.png`. |
+
+
+
+
