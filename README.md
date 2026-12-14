@@ -143,7 +143,7 @@ Catálogo de 4 prendas con 10 € de descuento (After Hours Tee, Necessary Girl 
 | `bootstrap-5.3.9-dist/` | Bootstrap 5.3.9 descargado en local; la página usa `bootstrap-5.3.9-dist/css/bootstrap.min.css`. |
 | `scss/main.scss` | Estilos propios en Sass: variables, anidamiento y un mixin para dos variantes de botón. |
 | `css/main.css` | CSS generado desde el `.scss`; es el que enlaza el HTML, después de Bootstrap. |
-| `docs/ac22-comprobacion.md` | Boceto, decisiones y comprobaciones, con capturas en `docs/capturas/ac22-*.png`. |
+| `docs/comprobacionAC22.md` | Boceto, decisiones y comprobaciones, con capturas en `docs/capturas/ac22-*.png`. |
 
 
 
